@@ -2,7 +2,7 @@ namespace ProjectHUB;
 
 using { sap.common.CodeList, managed, Currency } from '@sap/cds/common';
 
-using { ProjectHUB.ProjectAssignments } from './project-assignment';
+using { ProjectHUB.ProjectAssignments } from './project-assignments';
 using { ProjectHUB.Tasks } from './tasks';
 using { ProjectHUB.Milestones } from './milestones';
 
