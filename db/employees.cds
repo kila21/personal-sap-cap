@@ -4,7 +4,7 @@ using { sap.common.CodeList, managed } from '@sap/cds/common';
 
 using { ProjectHUB.Departments } from './departments';
 using { ProjectHUB.Tasks } from './tasks';
-using { ProjectHUB.ProjectAssignments } from './project-assignment';
+using { ProjectHUB.ProjectAssignments } from './project-assignments';
 
 entity Employees: managed {
     key ID:            UUID;
