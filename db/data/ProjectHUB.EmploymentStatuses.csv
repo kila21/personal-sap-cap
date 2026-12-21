@@ -1,0 +1,4 @@
+code,name,descr
+ACTIVE,Active,Employee is currently active
+ON_LEAVE,On Leave,Employee is temporarily on leave
+TERMINATED,Terminated,Employment has ended
