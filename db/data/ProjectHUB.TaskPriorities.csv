@@ -1,0 +1,4 @@
+code,name,descr
+LOW,Low,Low task priority
+MEDIUM,Medium,Normal task priority
+HIGH,High,High task priority

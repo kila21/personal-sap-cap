@@ -1,0 +1,4 @@
+code,name,descr
+PLANNED,Planned,Milestone has been planned
+IN_PROGRESS,In Progress,Work towards the milestone is ongoing
+COMPLETED,Completed,Milestone has been achieved
