@@ -33,10 +33,12 @@ entity Projects : managed {
 
 entity ProjectStatuses : CodeList {
     key code:           String(20);
+    criticality: Integer;
 }
 
 entity ProjectPriorities : CodeList{
     key code:           String(20);
+    criticality: Integer;
 }
 
 entity ProjectCategories : CodeList {

@@ -1,4 +1,4 @@
-code,name,descr
-LOW,Low,Low project priority
-MEDIUM,Medium,Normal project priority
-HIGH,High,High project priority
+code,name,descr,criticality
+LOW,Low,Low priority,3
+MEDIUM,Medium,Medium priority,2
+HIGH,High,High priority,1
