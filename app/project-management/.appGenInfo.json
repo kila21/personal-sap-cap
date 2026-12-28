@@ -1,0 +1,33 @@
+{
+  "generationParameters": {
+    "generationDate": "Mon Dec 28 2026 07:34:50 GMT+0400 (Georgia Standard Time)",
+    "generatorPlatform": "Visual Studio Code",
+    "serviceType": "Local CAP",
+    "metadataFilename": "",
+    "serviceUrl": "http://localhost:4004/odata/v4/project-management/",
+    "appName": "project-management",
+    "appTitle": "Project Management",
+    "appDescription": "Project Management application for ProjectHub",
+    "appNamespace": "projecthub.projectmanagement",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.154.1",
+    "enableCodeAssist": false,
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": false,
+    "generatorVersion": "1.18.7",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "Projects"
+      },
+      {
+        "type": "Navigation Entity",
+        "value": "None"
+      }
+    ],
+    "launchText": "To launch the generated app, start your CAP project:  and navigate to the following location in your browser:\n\nhttp://localhost:4004/project-management/webapp/index.html"
+  }
+}
